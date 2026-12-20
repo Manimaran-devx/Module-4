@@ -27,10 +27,12 @@ f.close()
 ```
 
 ## Output
+```
 The sun is bright.
 Apple is red.
 Today is Monday.
 Python is easy.
 This is a book.
+```
 ## Result
 Thus, the Python program to count the number of lines that do not start with the alphabet 'T' in a text file was executed successfully.
